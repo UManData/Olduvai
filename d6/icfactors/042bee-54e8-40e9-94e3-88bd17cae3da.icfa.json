@@ -6,10 +6,54 @@
         "value": 1.0
     },
     "CDD": {
-        "error": 0.0,
-        "fit": "default",
-        "references": [],
-        "value": 1.0
+        "error": 0.0037768989649963826,
+        "fit": "Average",
+        "reference_data": {
+            "es": [
+                0.0019757688108809996,
+                0.0023557805688805113,
+                0.002100440248640631,
+                0.00196448698513131
+            ],
+            "vs": [
+                1.0866997874670925,
+                1.0953032135149712,
+                1.090891656869703,
+                1.0937403459718664
+            ],
+            "xs": [
+                1796406583.0,
+                1796417034.0,
+                1796427478.0,
+                1796436297.0
+            ]
+        },
+        "reference_detector": "H1",
+        "references": [
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10684",
+                "uuid": "e72f9cf7-1e4f-4f86-a3c4-faa04ce290e9"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10685",
+                "uuid": "e95d4b48-33fa-4182-ac0d-ebe684bcb167"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10686",
+                "uuid": "9681cace-ad73-4299-8c0e-52aa13942315"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10687",
+                "uuid": "b743edb7-4eb3-4392-ad7e-d8d231c74aa0"
+            }
+        ],
+        "reviewed": true,
+        "standard_ratio": 295.5,
+        "value": 1.0916587509559084
     },
     "H1": {
         "error": 0.0,
