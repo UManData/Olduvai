@@ -1,0 +1,62 @@
+{
+    "Ar36": {
+        "error": 0.00017474847923181386,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "ba-01-A-35050"
+            }
+        ],
+        "value": 0.004351155670332238
+    },
+    "Ar37": {
+        "error": 0.009024080232508816,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "ba-01-A-35050"
+            }
+        ],
+        "value": 0.011287491656038214
+    },
+    "Ar38": {
+        "error": 0.011832567026861907,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "ba-01-A-35050"
+            }
+        ],
+        "value": 0.006612961840150273
+    },
+    "Ar39": {
+        "error": 0.009755180199719157,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "ba-01-A-35050"
+            }
+        ],
+        "value": 0.013032100671922921
+    },
+    "Ar40": {
+        "error": 0.020806563357425686,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "ba-01-A-35050"
+            }
+        ],
+        "value": 1.2133909663061373
+    }
+}
