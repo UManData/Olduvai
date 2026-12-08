@@ -6,10 +6,38 @@
         "value": 1.0
     },
     "CDD": {
-        "error": 0.0,
-        "fit": "default",
-        "references": [],
-        "value": 1.0
+        "error": 0.001252513002220068,
+        "fit": "Average",
+        "reference_data": {
+            "es": [
+                0.0021079419374376435,
+                0.0018523832378045148
+            ],
+            "vs": [
+                1.0909534044071212,
+                1.089182083532333
+            ],
+            "xs": [
+                1796587051.0,
+                1796597495.0
+            ]
+        },
+        "reference_detector": "H1",
+        "references": [
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10692",
+                "uuid": "12447a61-95a4-446d-b866-a81ab0bf8468"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10693",
+                "uuid": "499b3caf-0449-4f67-af25-b66817d06147"
+            }
+        ],
+        "reviewed": true,
+        "standard_ratio": 295.5,
+        "value": 1.090067743969727
     },
     "H1": {
         "error": 0.0,
