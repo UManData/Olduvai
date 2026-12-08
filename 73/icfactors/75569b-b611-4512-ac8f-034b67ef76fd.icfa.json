@@ -6,10 +6,46 @@
         "value": 1.0
     },
     "CDD": {
-        "error": 0.0,
-        "fit": "default",
-        "references": [],
-        "value": 1.0
+        "error": 0.004688287333739198,
+        "fit": "Average",
+        "reference_data": {
+            "es": [
+                0.0020488324995519016,
+                0.0022710523321552677,
+                0.0018071852714014545
+            ],
+            "vs": [
+                1.091614258254571,
+                1.0973098448800767,
+                1.088011444300204
+            ],
+            "xs": [
+                1796665791.0,
+                1796686053.0,
+                1796694875.0
+            ]
+        },
+        "reference_detector": "H1",
+        "references": [
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10694",
+                "uuid": "f4036d51-3191-42a8-a754-0ec94e813a95"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10695",
+                "uuid": "8410cde2-c8c7-43de-bc7b-16f1bdfb74d1"
+            },
+            {
+                "exclude": "ok",
+                "record_id": "a-01-A-10696",
+                "uuid": "3e186cb6-986c-4a51-8e9c-ef7aabc33677"
+            }
+        ],
+        "reviewed": true,
+        "standard_ratio": 295.5,
+        "value": 1.0923118491449506
     },
     "H1": {
         "error": 0.0,
