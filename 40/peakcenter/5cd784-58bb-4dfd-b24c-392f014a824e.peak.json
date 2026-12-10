@@ -1,0 +1,42 @@
+{
+    "AX": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QM91O7zp/xBAz3llvOn/EEDPfY+86f8QQM+Burzp/xBAz4XkvOn/EEDPig686f8QQM+OObzp/xBAz5JjvOn/EEDPlo286f8QQM+auLzp/xBAz57ivOn/EEDPowy86f8QQM+nN7zp/xBAz6thvOn/EEDPr4y86f8QQM+ztrzp/xBAz7fgvOn/EEDPvAu86f8QQM/ANbzp/xBAz8RfvOn/EEDPyIq86f8QQM/MtLzp/xBAz9DevOn/EEDP1Qm86f8Q",
+        "resolution": null
+    },
+    "CDD": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QM91O7V+h2BAz3lltX6HYEDPfY+1fodgQM+BurV+h2BAz4XktX6HYEDPig61fodgQM+OObV+h2BAz5JjtX6HYEDPlo21fodgQM+auLV+h2BAz57itX6HYEDPowy1fodgQM+nN7V+h2BAz6thtX6HYEDPr4y1fodgQM+ztrV+h2BAz7fgtX6HYEDPvAu1fodgQM/ANbV+h2BAz8RftX6HYEDPyIq1fodgQM/MtLV+h2BAz9DetX6HYEDP1Qm1fodg",
+        "resolution": null
+    },
+    "H1": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QM91O74wEm1Az3llvjASbUDPfY++MBJtQM+Bur4wEm1Az4XkvjASbUDPig6+MBJtQM+OOb4wEm1Az5JjvjASbUDPlo2+MBJtQM+auL4wEm1Az57ivjASbUDPowy+MBJtQM+nN74wEm1Az6thvjASbUDPr4y+MBJtQM+ztr4wEm1Az7fgvjASbUDPvAu+MBJtQM/ANb4wEm1Az8RfvjASbUDPyIq+MBJtQM/MtL4wEm1Az9DevjASbUDP1Qm+MBJt",
+        "resolution": null
+    },
+    "fmt": ">ff",
+    "interpolation": "cubic",
+    "reference_detector": "H1",
+    "reference_isotope": "Ar40"
+}
